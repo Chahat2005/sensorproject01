@@ -19,7 +19,7 @@ setup(
     name='Fault_detection',
     version='0.0.1',
     author='Chahat',
-    author_email='chahatv679@gmail.com',
+    author_email='chahatv210@gmail.com',
     install_requirements=get_requirements('requirements.txt'),
     packages=find_packages()
 
